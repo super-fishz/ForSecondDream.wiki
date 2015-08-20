@@ -23,7 +23,6 @@
 - Method: GET
 - URL: http://119.205.252.243:8080/data/address/{도}
 - Result JSON
-
 <code><pre>
     [ string ]  <- 문자열 배열
 </pre></code>
@@ -33,7 +32,6 @@
 - Method: GET
 - URL: http://119.205.252.243:8080/data/address/{도}/{시}
 - Result JSON
-
 <code><pre>
     [ string ]  <- 문자열 배열
 </pre></code>
